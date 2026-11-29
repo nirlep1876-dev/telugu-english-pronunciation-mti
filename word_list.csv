@@ -1,0 +1,37 @@
+word_id,word,contrast,target,note
+D01,vine,v_w,v,
+D02,vest,v_w,v,
+D03,vet,v_w,v,
+D04,verse,v_w,v,
+D05,wine,v_w,w,control
+D06,west,v_w,w,control
+D07,wet,v_w,w,control
+D08,worse,v_w,w,control
+D09,zoo,z_dz,z,
+D10,zest,z_dz,z,
+D11,zinc,z_dz,z,
+D12,lazy,z_dz,z,z in the middle of the word
+D13,jest,z_dz,dʒ,control
+D14,juice,z_dz,dʒ,control
+D15,fan,f_p,f,
+D16,fill,f_p,f,
+D17,fine,f_p,f,
+D18,coffee,f_p,f,f in the middle of the word
+D19,pan,f_p,pʰ,control
+D20,pin,f_p,pʰ,control
+D21,thin,th,θ,
+D22,three,th,θ,
+D23,this,th,ð,
+D24,then,th,ð,
+D25,tin,th,t,control
+D26,den,th,d,control
+D27,desk,final_cluster,kept,
+D28,asked,final_cluster,kept,
+D29,texts,final_cluster,kept,
+D30,world,final_cluster,kept,
+D31,tests,final_cluster,kept,
+D32,months,final_cluster,kept,
+D33,school,s_cluster,kept,
+D34,speak,s_cluster,kept,
+D35,station,s_cluster,kept,
+D36,stop,s_cluster,kept,

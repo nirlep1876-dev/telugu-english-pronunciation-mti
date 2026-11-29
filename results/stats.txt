@@ -1,0 +1,10 @@
+Chi-square: target-like vs. age band of starting English (learners only)
+
+f_p            not enough variation to test
+final_cluster  not enough variation to test
+s_cluster      not enough variation to test
+th             not enough variation to test
+v_w            not enough variation to test
+z_dz           not enough variation to test
+
+Clips from one speaker are not independent; treat p-values as a guide.

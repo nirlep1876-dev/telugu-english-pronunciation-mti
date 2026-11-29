@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+matplotlib
+scikit-learn
+joblib
+praat-parselmouth   # Praat acoustic analysis (formants, voicing, intensity)
+sounddevice         # recording and the listening tool
+streamlit           # the app

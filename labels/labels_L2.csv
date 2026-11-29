@@ -1,0 +1,1297 @@
+file,word_id,label
+S09_D01_r3.wav,D01,b
+S03_D36_r1.wav,D36,vowel before
+S11_D20_r3.wav,D20,other
+S06_D27_r1.wav,D27,kept
+S03_D09_r2.wav,D09,dʒ
+S10_D14_r2.wav,D14,other
+S12_D03_r2.wav,D03,v
+S11_D12_r2.wav,D12,other
+S04_D03_r2.wav,D03,ʋ
+S04_D23_r2.wav,D23,other
+S06_D17_r3.wav,D17,p
+S09_D31_r1.wav,D31,other
+S12_D09_r1.wav,D09,other
+S07_D28_r3.wav,D28,vowel added
+S05_D01_r2.wav,D01,w
+S08_D07_r1.wav,D07,ʋ
+S02_D26_r1.wav,D26,d
+S04_D28_r1.wav,D28,kept
+S10_D04_r1.wav,D04,other
+S09_D25_r2.wav,D25,θ
+S08_D34_r2.wav,D34,vowel inside
+S03_D15_r2.wav,D15,f
+S05_D33_r1.wav,D33,kept
+S08_D33_r2.wav,D33,other
+S11_D23_r1.wav,D23,t
+S12_D19_r2.wav,D19,f
+S02_D36_r3.wav,D36,kept
+S08_D16_r2.wav,D16,pʰ
+S09_D07_r1.wav,D07,v
+S11_D21_r3.wav,D21,ð
+S06_D01_r3.wav,D01,w
+S09_D22_r3.wav,D22,d̪
+S05_D33_r2.wav,D33,kept
+S05_D09_r1.wav,D09,dʒ
+S01_D31_r3.wav,D31,kept
+S10_D27_r1.wav,D27,kept
+S09_D11_r2.wav,D11,other
+S07_D12_r3.wav,D12,s
+S12_D35_r1.wav,D35,vowel inside
+S06_D12_r2.wav,D12,dʒ
+S04_D14_r1.wav,D14,s
+S01_D22_r2.wav,D22,d
+S10_D32_r1.wav,D32,consonant dropped
+S03_D13_r1.wav,D13,other
+S03_D20_r3.wav,D20,pʰ
+S09_D32_r3.wav,D32,consonant dropped
+S02_D31_r1.wav,D31,other
+S01_D31_r2.wav,D31,consonant dropped
+S10_D21_r3.wav,D21,ð
+S11_D29_r3.wav,D29,kept
+S04_D11_r2.wav,D11,other
+S04_D25_r3.wav,D25,ð
+S06_D26_r2.wav,D26,ð
+S10_D22_r2.wav,D22,d
+S10_D07_r3.wav,D07,other
+S01_D24_r1.wav,D24,t̪ʰ
+S01_D18_r1.wav,D18,pʰ
+S02_D13_r3.wav,D13,s
+S09_D08_r3.wav,D08,v
+S04_D25_r1.wav,D25,d
+S07_D24_r2.wav,D24,t̪
+S10_D05_r2.wav,D05,ʋ
+S01_D29_r3.wav,D29,vowel added
+S11_D29_r1.wav,D29,other
+S08_D15_r2.wav,D15,p
+S08_D09_r1.wav,D09,z
+S01_D01_r3.wav,D01,other
+S10_D28_r1.wav,D28,consonant dropped
+S01_D20_r1.wav,D20,f
+S05_D05_r1.wav,D05,w
+S03_D30_r2.wav,D30,consonant dropped
+S10_D30_r1.wav,D30,kept
+S04_D10_r1.wav,D10,z
+S07_D32_r3.wav,D32,vowel added
+S08_D23_r3.wav,D23,t̪ʰ
+S11_D35_r3.wav,D35,vowel inside
+S11_D18_r2.wav,D18,pʰ
+S02_D07_r3.wav,D07,ʋ
+S03_D25_r3.wav,D25,d
+S07_D30_r1.wav,D30,consonant dropped
+S10_D36_r3.wav,D36,other
+S06_D19_r3.wav,D19,p
+S05_D03_r2.wav,D03,v
+S02_D08_r1.wav,D08,v
+S02_D23_r2.wav,D23,d̪
+S10_D23_r1.wav,D23,t̪ʰ
+S05_D32_r1.wav,D32,kept
+S07_D13_r3.wav,D13,z
+S11_D19_r2.wav,D19,p
+S10_D24_r1.wav,D24,t
+S01_D02_r2.wav,D02,ʋ
+S08_D03_r3.wav,D03,w
+S04_D33_r2.wav,D33,other
+S08_D11_r3.wav,D11,other
+S12_D32_r3.wav,D32,kept
+S12_D01_r1.wav,D01,v
+S06_D33_r2.wav,D33,kept
+S12_D05_r2.wav,D05,w
+S03_D22_r1.wav,D22,θ
+S09_D26_r3.wav,D26,t̪
+S07_D14_r2.wav,D14,dʒ
+S02_D27_r1.wav,D27,other
+S02_D31_r3.wav,D31,vowel added
+S10_D30_r3.wav,D30,kept
+S06_D29_r3.wav,D29,consonant dropped
+S11_D04_r1.wav,D04,ʋ
+S02_D16_r3.wav,D16,f
+S05_D31_r1.wav,D31,consonant dropped
+S03_D35_r1.wav,D35,vowel before
+S08_D08_r2.wav,D08,w
+S11_D14_r1.wav,D14,z
+S07_D03_r3.wav,D03,ʋ
+S01_D15_r3.wav,D15,other
+S10_D26_r1.wav,D26,t
+S08_D36_r3.wav,D36,vowel before
+S03_D25_r1.wav,D25,t
+S09_D26_r1.wav,D26,t
+S06_D01_r2.wav,D01,b
+S08_D36_r2.wav,D36,kept
+S03_D26_r3.wav,D26,t
+S07_D32_r1.wav,D32,consonant dropped
+S10_D20_r2.wav,D20,other
+S05_D16_r1.wav,D16,pʰ
+S07_D14_r3.wav,D14,s
+S06_D34_r1.wav,D34,vowel before
+S10_D20_r1.wav,D20,f
+S01_D19_r3.wav,D19,other
+S12_D21_r3.wav,D21,θ
+S03_D19_r1.wav,D19,other
+S08_D26_r2.wav,D26,d
+S07_D16_r2.wav,D16,pʰ
+S08_D36_r1.wav,D36,other
+S01_D07_r1.wav,D07,ʋ
+S11_D19_r1.wav,D19,p
+S10_D01_r3.wav,D01,w
+S03_D22_r2.wav,D22,d
+S10_D06_r1.wav,D06,v
+S11_D03_r1.wav,D03,w
+S11_D02_r2.wav,D02,b
+S09_D31_r2.wav,D31,consonant dropped
+S08_D31_r3.wav,D31,consonant dropped
+S06_D01_r1.wav,D01,v
+S08_D20_r3.wav,D20,p
+S07_D25_r2.wav,D25,t̪
+S07_D21_r1.wav,D21,d̪
+S03_D04_r1.wav,D04,other
+S10_D36_r2.wav,D36,vowel inside
+S06_D22_r1.wav,D22,θ
+S04_D08_r2.wav,D08,v
+S08_D18_r1.wav,D18,p
+S09_D20_r2.wav,D20,pʰ
+S05_D17_r3.wav,D17,p
+S02_D14_r1.wav,D14,z
+S08_D35_r2.wav,D35,kept
+S08_D23_r1.wav,D23,d̪
+S04_D12_r1.wav,D12,s
+S11_D16_r2.wav,D16,p
+S04_D31_r2.wav,D31,other
+S02_D14_r3.wav,D14,z
+S01_D25_r3.wav,D25,d̪
+S09_D13_r2.wav,D13,dʒ
+S03_D04_r2.wav,D04,ʋ
+S03_D33_r2.wav,D33,kept
+S02_D10_r2.wav,D10,other
+S02_D13_r2.wav,D13,z
+S05_D22_r1.wav,D22,d
+S06_D24_r1.wav,D24,t̪
+S05_D15_r3.wav,D15,other
+S07_D20_r2.wav,D20,f
+S06_D16_r2.wav,D16,p
+S10_D34_r3.wav,D34,vowel inside
+S10_D03_r2.wav,D03,v
+S10_D08_r1.wav,D08,ʋ
+S10_D21_r2.wav,D21,t̪ʰ
+S06_D19_r2.wav,D19,other
+S05_D17_r2.wav,D17,p
+S07_D20_r1.wav,D20,other
+S11_D16_r3.wav,D16,p
+S02_D25_r2.wav,D25,t
+S04_D01_r2.wav,D01,w
+S04_D18_r3.wav,D18,other
+S07_D09_r2.wav,D09,other
+S12_D04_r3.wav,D04,w
+S05_D04_r1.wav,D04,other
+S04_D22_r1.wav,D22,t̪ʰ
+S03_D08_r3.wav,D08,b
+S03_D29_r2.wav,D29,kept
+S08_D10_r1.wav,D10,s
+S06_D23_r2.wav,D23,t̪ʰ
+S06_D13_r2.wav,D13,dʒ
+S09_D30_r2.wav,D30,other
+S06_D02_r3.wav,D02,other
+S05_D11_r3.wav,D11,s
+S01_D24_r3.wav,D24,other
+S08_D28_r3.wav,D28,other
+S09_D27_r1.wav,D27,other
+S09_D29_r2.wav,D29,vowel added
+S04_D11_r1.wav,D11,other
+S12_D26_r3.wav,D26,t
+S12_D16_r2.wav,D16,f
+S01_D20_r2.wav,D20,p
+S07_D26_r2.wav,D26,t̪
+S02_D04_r3.wav,D04,v
+S07_D18_r3.wav,D18,pʰ
+S09_D28_r1.wav,D28,consonant dropped
+S12_D22_r1.wav,D22,d
+S09_D36_r2.wav,D36,vowel before
+S01_D33_r2.wav,D33,vowel before
+S06_D20_r3.wav,D20,f
+S08_D04_r3.wav,D04,v
+S09_D17_r3.wav,D17,pʰ
+S10_D32_r3.wav,D32,other
+S02_D18_r2.wav,D18,f
+S04_D24_r2.wav,D24,other
+S08_D08_r1.wav,D08,b
+S02_D10_r3.wav,D10,dʒ
+S02_D36_r1.wav,D36,vowel before
+S04_D05_r2.wav,D05,w
+S12_D02_r3.wav,D02,b
+S05_D01_r1.wav,D01,ʋ
+S04_D29_r2.wav,D29,consonant dropped
+S05_D20_r1.wav,D20,f
+S10_D24_r2.wav,D24,d
+S09_D35_r1.wav,D35,vowel inside
+S09_D21_r3.wav,D21,d
+S01_D19_r1.wav,D19,p
+S03_D24_r3.wav,D24,t
+S10_D02_r3.wav,D02,ʋ
+S06_D14_r2.wav,D14,z
+S09_D12_r1.wav,D12,dʒ
+S10_D29_r1.wav,D29,consonant dropped
+S02_D20_r1.wav,D20,f
+S09_D02_r1.wav,D02,v
+S07_D05_r2.wav,D05,other
+S12_D08_r2.wav,D08,ʋ
+S02_D05_r2.wav,D05,w
+S04_D16_r2.wav,D16,other
+S04_D09_r2.wav,D09,z
+S08_D21_r1.wav,D21,θ
+S03_D31_r3.wav,D31,consonant dropped
+S07_D04_r1.wav,D04,b
+S02_D32_r2.wav,D32,other
+S02_D33_r1.wav,D33,other
+S12_D26_r1.wav,D26,t̪
+S08_D30_r1.wav,D30,vowel added
+S04_D15_r1.wav,D15,f
+S07_D33_r3.wav,D33,vowel inside
+S10_D35_r2.wav,D35,other
+S12_D21_r1.wav,D21,ð
+S07_D17_r3.wav,D17,f
+S06_D05_r1.wav,D05,b
+S03_D34_r3.wav,D34,other
+S05_D19_r2.wav,D19,f
+S04_D36_r2.wav,D36,kept
+S06_D17_r1.wav,D17,pʰ
+S04_D32_r3.wav,D32,vowel added
+S05_D23_r3.wav,D23,t̪ʰ
+S01_D02_r1.wav,D02,v
+S01_D26_r1.wav,D26,d
+S05_D24_r1.wav,D24,ð
+S12_D09_r2.wav,D09,other
+S01_D12_r3.wav,D12,dʒ
+S03_D16_r2.wav,D16,other
+S10_D31_r2.wav,D31,other
+S10_D21_r1.wav,D21,other
+S06_D12_r1.wav,D12,s
+S02_D14_r2.wav,D14,other
+S07_D05_r3.wav,D05,ʋ
+S03_D01_r3.wav,D01,other
+S05_D18_r1.wav,D18,f
+S01_D18_r2.wav,D18,f
+S01_D32_r3.wav,D32,vowel added
+S05_D27_r2.wav,D27,vowel added
+S05_D14_r1.wav,D14,s
+S09_D11_r3.wav,D11,z
+S05_D26_r3.wav,D26,t
+S01_D15_r1.wav,D15,pʰ
+S12_D11_r3.wav,D11,dʒ
+S10_D31_r3.wav,D31,kept
+S10_D25_r1.wav,D25,t
+S01_D17_r2.wav,D17,f
+S06_D21_r1.wav,D21,d̪
+S11_D36_r3.wav,D36,other
+S05_D29_r1.wav,D29,other
+S07_D01_r3.wav,D01,ʋ
+S01_D30_r1.wav,D30,kept
+S03_D18_r2.wav,D18,pʰ
+S06_D24_r2.wav,D24,t̪ʰ
+S06_D14_r3.wav,D14,s
+S08_D12_r2.wav,D12,other
+S03_D11_r3.wav,D11,z
+S01_D27_r3.wav,D27,vowel added
+S11_D08_r3.wav,D08,ʋ
+S01_D13_r2.wav,D13,dʒ
+S08_D07_r2.wav,D07,b
+S02_D19_r1.wav,D19,f
+S12_D02_r2.wav,D02,other
+S07_D30_r3.wav,D30,vowel added
+S09_D31_r3.wav,D31,vowel added
+S11_D01_r2.wav,D01,ʋ
+S05_D32_r2.wav,D32,vowel added
+S03_D23_r2.wav,D23,ð
+S07_D23_r3.wav,D23,θ
+S07_D10_r3.wav,D10,dʒ
+S12_D17_r3.wav,D17,p
+S11_D01_r3.wav,D01,other
+S05_D19_r3.wav,D19,p
+S11_D05_r2.wav,D05,b
+S05_D34_r1.wav,D34,kept
+S03_D29_r3.wav,D29,other
+S08_D09_r3.wav,D09,s
+S02_D36_r2.wav,D36,other
+S04_D10_r2.wav,D10,s
+S08_D27_r2.wav,D27,other
+S05_D30_r1.wav,D30,other
+S06_D03_r2.wav,D03,v
+S10_D10_r2.wav,D10,z
+S10_D09_r3.wav,D09,other
+S10_D12_r3.wav,D12,s
+S09_D22_r1.wav,D22,t̪ʰ
+S11_D27_r3.wav,D27,kept
+S07_D18_r1.wav,D18,f
+S04_D09_r1.wav,D09,dʒ
+S09_D03_r2.wav,D03,other
+S12_D12_r1.wav,D12,z
+S03_D12_r3.wav,D12,s
+S01_D23_r1.wav,D23,θ
+S06_D20_r1.wav,D20,pʰ
+S11_D25_r2.wav,D25,other
+S05_D13_r2.wav,D13,other
+S04_D36_r1.wav,D36,vowel inside
+S04_D13_r3.wav,D13,dʒ
+S08_D14_r3.wav,D14,other
+S03_D10_r3.wav,D10,other
+S12_D31_r2.wav,D31,kept
+S07_D22_r3.wav,D22,other
+S02_D03_r1.wav,D03,ʋ
+S10_D11_r1.wav,D11,other
+S09_D06_r2.wav,D06,ʋ
+S10_D28_r3.wav,D28,consonant dropped
+S07_D02_r3.wav,D02,v
+S05_D29_r2.wav,D29,vowel added
+S06_D36_r1.wav,D36,vowel inside
+S05_D15_r1.wav,D15,other
+S12_D10_r3.wav,D10,other
+S06_D07_r3.wav,D07,ʋ
+S10_D18_r3.wav,D18,other
+S12_D16_r1.wav,D16,f
+S04_D22_r3.wav,D22,other
+S07_D30_r2.wav,D30,kept
+S03_D14_r2.wav,D14,s
+S01_D28_r1.wav,D28,consonant dropped
+S06_D27_r2.wav,D27,consonant dropped
+S03_D22_r3.wav,D22,ð
+S10_D02_r1.wav,D02,b
+S03_D06_r1.wav,D06,other
+S02_D01_r1.wav,D01,v
+S11_D20_r2.wav,D20,other
+S06_D08_r1.wav,D08,b
+S06_D15_r3.wav,D15,f
+S02_D21_r2.wav,D21,d
+S06_D02_r2.wav,D02,other
+S04_D26_r3.wav,D26,t̪
+S03_D09_r1.wav,D09,other
+S02_D11_r2.wav,D11,other
+S12_D06_r3.wav,D06,v
+S08_D29_r2.wav,D29,vowel added
+S09_D06_r3.wav,D06,ʋ
+S06_D07_r1.wav,D07,other
+S06_D29_r2.wav,D29,vowel added
+S02_D11_r3.wav,D11,s
+S03_D36_r3.wav,D36,other
+S01_D23_r2.wav,D23,other
+S04_D04_r1.wav,D04,v
+S07_D19_r3.wav,D19,f
+S08_D15_r1.wav,D15,pʰ
+S09_D18_r3.wav,D18,pʰ
+S02_D26_r2.wav,D26,t̪ʰ
+S09_D24_r3.wav,D24,θ
+S02_D17_r1.wav,D17,other
+S08_D32_r3.wav,D32,kept
+S04_D35_r2.wav,D35,vowel before
+S09_D04_r1.wav,D04,v
+S05_D25_r1.wav,D25,other
+S02_D18_r1.wav,D18,f
+S02_D04_r1.wav,D04,w
+S08_D24_r1.wav,D24,other
+S04_D29_r3.wav,D29,consonant dropped
+S01_D25_r1.wav,D25,t̪ʰ
+S04_D09_r3.wav,D09,other
+S11_D22_r3.wav,D22,other
+S12_D25_r1.wav,D25,other
+S08_D06_r3.wav,D06,w
+S04_D18_r1.wav,D18,other
+S06_D36_r3.wav,D36,vowel before
+S06_D05_r3.wav,D05,b
+S09_D01_r1.wav,D01,w
+S01_D09_r1.wav,D09,dʒ
+S04_D19_r2.wav,D19,f
+S07_D05_r1.wav,D05,ʋ
+S02_D29_r2.wav,D29,other
+S11_D31_r3.wav,D31,consonant dropped
+S06_D29_r1.wav,D29,consonant dropped
+S12_D30_r1.wav,D30,kept
+S11_D22_r2.wav,D22,t̪ʰ
+S06_D13_r1.wav,D13,s
+S09_D10_r3.wav,D10,other
+S02_D31_r2.wav,D31,vowel added
+S02_D27_r3.wav,D27,other
+S08_D01_r3.wav,D01,other
+S04_D18_r2.wav,D18,other
+S06_D05_r2.wav,D05,ʋ
+S04_D27_r1.wav,D27,consonant dropped
+S08_D22_r2.wav,D22,d̪
+S04_D06_r2.wav,D06,b
+S08_D04_r1.wav,D04,ʋ
+S05_D36_r1.wav,D36,vowel before
+S01_D26_r2.wav,D26,d
+S10_D34_r1.wav,D34,other
+S01_D21_r2.wav,D21,d
+S03_D02_r2.wav,D02,b
+S08_D35_r3.wav,D35,kept
+S05_D12_r3.wav,D12,s
+S11_D29_r2.wav,D29,other
+S02_D18_r3.wav,D18,other
+S11_D09_r1.wav,D09,other
+S03_D08_r1.wav,D08,w
+S06_D31_r3.wav,D31,other
+S01_D18_r3.wav,D18,f
+S10_D29_r3.wav,D29,vowel added
+S04_D03_r1.wav,D03,other
+S09_D07_r3.wav,D07,other
+S12_D29_r3.wav,D29,other
+S06_D26_r1.wav,D26,t̪
+S03_D05_r3.wav,D05,other
+S12_D27_r2.wav,D27,kept
+S06_D11_r1.wav,D11,other
+S06_D28_r3.wav,D28,vowel added
+S09_D30_r3.wav,D30,kept
+S06_D18_r1.wav,D18,p
+S12_D33_r1.wav,D33,other
+S12_D19_r3.wav,D19,f
+S04_D32_r2.wav,D32,kept
+S12_D16_r3.wav,D16,other
+S02_D12_r1.wav,D12,other
+S10_D16_r3.wav,D16,other
+S09_D19_r3.wav,D19,f
+S07_D22_r1.wav,D22,other
+S04_D30_r3.wav,D30,other
+S11_D03_r2.wav,D03,v
+S09_D21_r1.wav,D21,ð
+S06_D12_r3.wav,D12,s
+S03_D13_r2.wav,D13,dʒ
+S09_D32_r1.wav,D32,kept
+S02_D12_r3.wav,D12,dʒ
+S12_D32_r1.wav,D32,consonant dropped
+S12_D11_r2.wav,D11,s
+S05_D25_r2.wav,D25,d̪
+S06_D17_r2.wav,D17,p
+S11_D24_r1.wav,D24,other
+S12_D24_r1.wav,D24,d̪
+S03_D06_r3.wav,D06,v
+S03_D33_r1.wav,D33,kept
+S05_D32_r3.wav,D32,vowel added
+S04_D32_r1.wav,D32,other
+S08_D02_r1.wav,D02,b
+S08_D07_r3.wav,D07,w
+S11_D11_r2.wav,D11,other
+S09_D16_r2.wav,D16,p
+S01_D06_r1.wav,D06,b
+S05_D11_r1.wav,D11,other
+S08_D34_r3.wav,D34,other
+S08_D22_r1.wav,D22,ð
+S11_D25_r3.wav,D25,t̪
+S04_D19_r1.wav,D19,other
+S06_D04_r2.wav,D04,ʋ
+S07_D35_r2.wav,D35,vowel inside
+S12_D22_r2.wav,D22,t̪
+S01_D03_r3.wav,D03,w
+S03_D28_r2.wav,D28,other
+S05_D24_r2.wav,D24,ð
+S12_D18_r1.wav,D18,f
+S03_D28_r3.wav,D28,kept
+S04_D10_r3.wav,D10,z
+S09_D33_r1.wav,D33,other
+S08_D01_r1.wav,D01,v
+S10_D24_r3.wav,D24,t̪
+S09_D06_r1.wav,D06,w
+S01_D01_r1.wav,D01,other
+S01_D22_r1.wav,D22,θ
+S12_D01_r2.wav,D01,other
+S08_D03_r2.wav,D03,other
+S02_D24_r3.wav,D24,t̪
+S01_D06_r2.wav,D06,v
+S10_D04_r3.wav,D04,b
+S06_D03_r3.wav,D03,ʋ
+S01_D03_r1.wav,D03,b
+S08_D10_r2.wav,D10,z
+S09_D23_r1.wav,D23,t̪ʰ
+S07_D08_r1.wav,D08,other
+S11_D32_r1.wav,D32,consonant dropped
+S04_D07_r2.wav,D07,ʋ
+S02_D10_r1.wav,D10,z
+S07_D35_r3.wav,D35,vowel before
+S12_D19_r1.wav,D19,pʰ
+S08_D18_r2.wav,D18,other
+S10_D12_r1.wav,D12,dʒ
+S07_D22_r2.wav,D22,ð
+S05_D19_r1.wav,D19,p
+S08_D19_r2.wav,D19,p
+S05_D21_r3.wav,D21,ð
+S10_D18_r2.wav,D18,p
+S03_D12_r1.wav,D12,dʒ
+S06_D08_r2.wav,D08,b
+S07_D24_r3.wav,D24,θ
+S11_D22_r1.wav,D22,t̪ʰ
+S10_D35_r3.wav,D35,kept
+S02_D16_r2.wav,D16,pʰ
+S02_D15_r3.wav,D15,p
+S05_D27_r3.wav,D27,consonant dropped
+S07_D10_r1.wav,D10,s
+S09_D32_r2.wav,D32,consonant dropped
+S08_D18_r3.wav,D18,f
+S09_D36_r3.wav,D36,vowel before
+S10_D27_r2.wav,D27,vowel added
+S02_D20_r2.wav,D20,other
+S07_D25_r1.wav,D25,ð
+S07_D31_r2.wav,D31,vowel added
+S01_D09_r2.wav,D09,z
+S01_D01_r2.wav,D01,v
+S05_D05_r3.wav,D05,other
+S07_D15_r3.wav,D15,pʰ
+S02_D19_r2.wav,D19,other
+S08_D02_r2.wav,D02,b
+S05_D29_r3.wav,D29,other
+S05_D07_r3.wav,D07,ʋ
+S12_D04_r2.wav,D04,w
+S11_D23_r3.wav,D23,t̪
+S07_D28_r1.wav,D28,consonant dropped
+S12_D18_r2.wav,D18,p
+S03_D26_r2.wav,D26,ð
+S07_D36_r2.wav,D36,kept
+S01_D35_r2.wav,D35,vowel before
+S04_D24_r1.wav,D24,t
+S06_D02_r1.wav,D02,other
+S04_D16_r1.wav,D16,f
+S07_D35_r1.wav,D35,kept
+S07_D26_r3.wav,D26,t̪ʰ
+S06_D21_r3.wav,D21,other
+S10_D19_r3.wav,D19,other
+S02_D12_r2.wav,D12,other
+S07_D33_r1.wav,D33,other
+S07_D07_r2.wav,D07,b
+S09_D13_r1.wav,D13,s
+S07_D33_r2.wav,D33,vowel before
+S10_D33_r1.wav,D33,kept
+S01_D16_r2.wav,D16,p
+S06_D11_r3.wav,D11,other
+S02_D05_r1.wav,D05,v
+S11_D27_r2.wav,D27,consonant dropped
+S07_D06_r2.wav,D06,other
+S05_D16_r3.wav,D16,other
+S11_D04_r3.wav,D04,other
+S12_D30_r3.wav,D30,consonant dropped
+S08_D12_r3.wav,D12,z
+S02_D23_r1.wav,D23,d
+S10_D03_r1.wav,D03,b
+S04_D31_r1.wav,D31,kept
+S09_D17_r2.wav,D17,f
+S06_D10_r1.wav,D10,dʒ
+S11_D17_r1.wav,D17,p
+S07_D19_r2.wav,D19,pʰ
+S05_D12_r1.wav,D12,dʒ
+S11_D36_r1.wav,D36,vowel inside
+S02_D21_r1.wav,D21,t̪ʰ
+S04_D12_r3.wav,D12,s
+S10_D11_r3.wav,D11,z
+S08_D05_r1.wav,D05,v
+S02_D20_r3.wav,D20,other
+S05_D12_r2.wav,D12,other
+S08_D33_r3.wav,D33,vowel before
+S02_D32_r1.wav,D32,vowel added
+S12_D07_r1.wav,D07,b
+S04_D23_r3.wav,D23,d
+S01_D33_r1.wav,D33,vowel inside
+S02_D35_r3.wav,D35,kept
+S11_D27_r1.wav,D27,other
+S12_D13_r2.wav,D13,z
+S06_D15_r1.wav,D15,other
+S05_D17_r1.wav,D17,f
+S04_D35_r3.wav,D35,other
+S12_D30_r2.wav,D30,kept
+S03_D11_r1.wav,D11,s
+S12_D27_r3.wav,D27,other
+S05_D05_r2.wav,D05,other
+S07_D06_r3.wav,D06,b
+S08_D31_r1.wav,D31,other
+S08_D19_r3.wav,D19,p
+S06_D09_r3.wav,D09,z
+S10_D31_r1.wav,D31,other
+S09_D16_r3.wav,D16,f
+S04_D04_r2.wav,D04,ʋ
+S12_D14_r1.wav,D14,dʒ
+S01_D33_r3.wav,D33,other
+S07_D27_r2.wav,D27,consonant dropped
+S01_D10_r2.wav,D10,z
+S03_D23_r1.wav,D23,d̪
+S07_D28_r2.wav,D28,kept
+S12_D06_r1.wav,D06,w
+S05_D36_r2.wav,D36,other
+S08_D20_r1.wav,D20,other
+S07_D09_r3.wav,D09,z
+S08_D26_r1.wav,D26,d̪
+S08_D16_r3.wav,D16,p
+S06_D28_r1.wav,D28,consonant dropped
+S02_D09_r3.wav,D09,dʒ
+S03_D10_r1.wav,D10,s
+S06_D32_r3.wav,D32,vowel added
+S11_D15_r2.wav,D15,f
+S05_D18_r3.wav,D18,f
+S01_D11_r3.wav,D11,dʒ
+S01_D20_r3.wav,D20,p
+S04_D01_r1.wav,D01,ʋ
+S11_D09_r3.wav,D09,dʒ
+S12_D33_r2.wav,D33,vowel before
+S06_D20_r2.wav,D20,f
+S04_D26_r1.wav,D26,t
+S12_D08_r1.wav,D08,ʋ
+S09_D27_r3.wav,D27,vowel added
+S09_D33_r3.wav,D33,vowel before
+S06_D33_r1.wav,D33,vowel before
+S03_D27_r3.wav,D27,kept
+S01_D11_r2.wav,D11,dʒ
+S01_D14_r3.wav,D14,other
+S04_D21_r3.wav,D21,other
+S08_D22_r3.wav,D22,other
+S04_D04_r3.wav,D04,other
+S12_D29_r1.wav,D29,consonant dropped
+S09_D01_r2.wav,D01,ʋ
+S08_D02_r3.wav,D02,w
+S10_D14_r1.wav,D14,other
+S09_D36_r1.wav,D36,kept
+S05_D23_r2.wav,D23,other
+S09_D21_r2.wav,D21,other
+S04_D01_r3.wav,D01,ʋ
+S03_D10_r2.wav,D10,s
+S09_D09_r3.wav,D09,z
+S10_D34_r2.wav,D34,vowel inside
+S09_D20_r1.wav,D20,f
+S04_D21_r2.wav,D21,t̪ʰ
+S05_D34_r2.wav,D34,vowel before
+S10_D28_r2.wav,D28,kept
+S06_D09_r1.wav,D09,dʒ
+S05_D03_r1.wav,D03,v
+S02_D32_r3.wav,D32,consonant dropped
+S09_D05_r2.wav,D05,ʋ
+S12_D17_r1.wav,D17,other
+S09_D07_r2.wav,D07,other
+S03_D30_r1.wav,D30,other
+S04_D07_r1.wav,D07,ʋ
+S07_D21_r2.wav,D21,θ
+S01_D05_r2.wav,D05,w
+S07_D02_r2.wav,D02,ʋ
+S08_D13_r3.wav,D13,s
+S11_D26_r3.wav,D26,θ
+S12_D32_r2.wav,D32,consonant dropped
+S04_D08_r1.wav,D08,ʋ
+S10_D35_r1.wav,D35,kept
+S02_D27_r2.wav,D27,consonant dropped
+S09_D33_r2.wav,D33,other
+S07_D11_r3.wav,D11,other
+S01_D07_r2.wav,D07,b
+S06_D19_r1.wav,D19,other
+S08_D08_r3.wav,D08,ʋ
+S12_D35_r3.wav,D35,vowel before
+S06_D14_r1.wav,D14,other
+S09_D19_r1.wav,D19,other
+S11_D01_r1.wav,D01,ʋ
+S05_D13_r1.wav,D13,s
+S06_D34_r3.wav,D34,kept
+S02_D16_r1.wav,D16,other
+S11_D03_r3.wav,D03,v
+S07_D29_r1.wav,D29,other
+S03_D21_r3.wav,D21,t
+S04_D11_r3.wav,D11,s
+S11_D12_r1.wav,D12,s
+S04_D34_r3.wav,D34,kept
+S05_D22_r3.wav,D22,ð
+S12_D24_r2.wav,D24,t̪
+S12_D21_r2.wav,D21,t̪ʰ
+S11_D23_r2.wav,D23,t̪ʰ
+S12_D02_r1.wav,D02,b
+S06_D22_r3.wav,D22,d̪
+S05_D21_r1.wav,D21,t
+S07_D13_r2.wav,D13,other
+S01_D28_r2.wav,D28,consonant dropped
+S07_D19_r1.wav,D19,other
+S07_D15_r1.wav,D15,f
+S10_D12_r2.wav,D12,s
+S09_D34_r3.wav,D34,other
+S12_D23_r3.wav,D23,t̪ʰ
+S01_D24_r2.wav,D24,θ
+S08_D17_r1.wav,D17,f
+S11_D11_r3.wav,D11,other
+S11_D24_r3.wav,D24,t̪
+S02_D11_r1.wav,D11,dʒ
+S06_D24_r3.wav,D24,θ
+S06_D06_r3.wav,D06,w
+S03_D31_r1.wav,D31,other
+S04_D23_r1.wav,D23,θ
+S01_D32_r2.wav,D32,vowel added
+S02_D21_r3.wav,D21,ð
+S01_D16_r3.wav,D16,pʰ
+S10_D15_r3.wav,D15,p
+S05_D07_r2.wav,D07,ʋ
+S12_D34_r3.wav,D34,other
+S10_D33_r3.wav,D33,kept
+S03_D18_r3.wav,D18,pʰ
+S11_D30_r1.wav,D30,other
+S01_D32_r1.wav,D32,consonant dropped
+S10_D11_r2.wav,D11,s
+S08_D27_r3.wav,D27,other
+S03_D07_r2.wav,D07,v
+S11_D35_r1.wav,D35,vowel before
+S02_D15_r2.wav,D15,p
+S03_D16_r1.wav,D16,other
+S04_D07_r3.wav,D07,ʋ
+S05_D11_r2.wav,D11,s
+S02_D05_r3.wav,D05,w
+S02_D09_r2.wav,D09,z
+S09_D23_r3.wav,D23,θ
+S08_D23_r2.wav,D23,t
+S01_D21_r3.wav,D21,other
+S12_D10_r2.wav,D10,other
+S11_D06_r3.wav,D06,other
+S06_D13_r3.wav,D13,z
+S10_D16_r2.wav,D16,p
+S07_D27_r1.wav,D27,consonant dropped
+S09_D34_r1.wav,D34,other
+S11_D16_r1.wav,D16,pʰ
+S11_D34_r3.wav,D34,vowel inside
+S11_D12_r3.wav,D12,other
+S11_D21_r2.wav,D21,d
+S07_D01_r1.wav,D01,v
+S03_D21_r1.wav,D21,t
+S10_D08_r2.wav,D08,v
+S06_D18_r3.wav,D18,other
+S04_D34_r1.wav,D34,vowel before
+S09_D14_r2.wav,D14,other
+S11_D02_r3.wav,D02,v
+S08_D11_r2.wav,D11,s
+S12_D20_r2.wav,D20,p
+S09_D14_r3.wav,D14,z
+S04_D02_r1.wav,D02,other
+S07_D07_r1.wav,D07,other
+S06_D33_r3.wav,D33,vowel inside
+S04_D12_r2.wav,D12,s
+S02_D29_r3.wav,D29,vowel added
+S03_D28_r1.wav,D28,vowel added
+S02_D22_r3.wav,D22,t̪
+S01_D05_r3.wav,D05,other
+S06_D36_r2.wav,D36,vowel before
+S01_D08_r1.wav,D08,v
+S01_D13_r1.wav,D13,dʒ
+S04_D30_r2.wav,D30,vowel added
+S04_D24_r3.wav,D24,d
+S12_D18_r3.wav,D18,other
+S12_D27_r1.wav,D27,kept
+S07_D34_r3.wav,D34,vowel inside
+S10_D15_r1.wav,D15,p
+S06_D09_r2.wav,D09,other
+S08_D29_r1.wav,D29,vowel added
+S07_D26_r1.wav,D26,ð
+S05_D31_r2.wav,D31,kept
+S05_D30_r2.wav,D30,consonant dropped
+S06_D32_r1.wav,D32,other
+S10_D13_r3.wav,D13,other
+S03_D27_r2.wav,D27,other
+S08_D31_r2.wav,D31,other
+S03_D36_r2.wav,D36,kept
+S09_D04_r2.wav,D04,w
+S09_D20_r3.wav,D20,p
+S09_D24_r1.wav,D24,ð
+S05_D25_r3.wav,D25,other
+S03_D17_r1.wav,D17,other
+S03_D19_r3.wav,D19,p
+S07_D31_r1.wav,D31,vowel added
+S09_D02_r2.wav,D02,other
+S07_D14_r1.wav,D14,dʒ
+S03_D04_r3.wav,D04,w
+S02_D24_r1.wav,D24,d̪
+S10_D10_r1.wav,D10,z
+S11_D30_r2.wav,D30,kept
+S05_D01_r3.wav,D01,other
+S05_D08_r3.wav,D08,w
+S02_D02_r1.wav,D02,ʋ
+S02_D28_r3.wav,D28,vowel added
+S05_D28_r3.wav,D28,vowel added
+S11_D21_r1.wav,D21,t̪
+S05_D26_r1.wav,D26,d
+S02_D02_r2.wav,D02,ʋ
+S08_D30_r3.wav,D30,consonant dropped
+S05_D10_r1.wav,D10,z
+S06_D15_r2.wav,D15,p
+S04_D15_r3.wav,D15,pʰ
+S10_D07_r2.wav,D07,other
+S04_D35_r1.wav,D35,vowel inside
+S02_D07_r1.wav,D07,w
+S10_D17_r3.wav,D17,p
+S11_D05_r1.wav,D05,other
+S12_D35_r2.wav,D35,kept
+S01_D16_r1.wav,D16,pʰ
+S04_D13_r2.wav,D13,dʒ
+S01_D28_r3.wav,D28,vowel added
+S11_D07_r2.wav,D07,other
+S08_D06_r2.wav,D06,other
+S08_D25_r3.wav,D25,t̪
+S08_D16_r1.wav,D16,f
+S03_D32_r1.wav,D32,kept
+S10_D36_r1.wav,D36,kept
+S07_D04_r3.wav,D04,v
+S02_D07_r2.wav,D07,other
+S09_D14_r1.wav,D14,s
+S12_D28_r3.wav,D28,vowel added
+S05_D10_r3.wav,D10,other
+S11_D13_r3.wav,D13,z
+S01_D09_r3.wav,D09,other
+S03_D30_r3.wav,D30,consonant dropped
+S06_D04_r3.wav,D04,ʋ
+S12_D07_r3.wav,D07,b
+S03_D21_r2.wav,D21,d
+S10_D26_r2.wav,D26,d̪
+S09_D10_r1.wav,D10,s
+S12_D25_r2.wav,D25,other
+S01_D04_r2.wav,D04,v
+S06_D30_r1.wav,D30,kept
+S01_D10_r3.wav,D10,dʒ
+S10_D06_r2.wav,D06,b
+S07_D34_r2.wav,D34,other
+S10_D13_r1.wav,D13,other
+S05_D06_r2.wav,D06,b
+S10_D04_r2.wav,D04,w
+S10_D10_r3.wav,D10,s
+S05_D02_r1.wav,D02,other
+S10_D13_r2.wav,D13,dʒ
+S03_D25_r2.wav,D25,t̪
+S04_D20_r3.wav,D20,p
+S09_D23_r2.wav,D23,t̪
+S09_D13_r3.wav,D13,other
+S07_D24_r1.wav,D24,t
+S11_D26_r2.wav,D26,t̪
+S01_D08_r2.wav,D08,other
+S11_D26_r1.wav,D26,ð
+S08_D25_r2.wav,D25,t̪
+S05_D03_r3.wav,D03,w
+S06_D10_r2.wav,D10,other
+S06_D11_r2.wav,D11,z
+S10_D19_r2.wav,D19,p
+S10_D07_r1.wav,D07,b
+S12_D15_r2.wav,D15,pʰ
+S02_D34_r1.wav,D34,vowel before
+S01_D22_r3.wav,D22,ð
+S12_D03_r1.wav,D03,v
+S01_D13_r3.wav,D13,s
+S05_D04_r2.wav,D04,w
+S02_D03_r3.wav,D03,w
+S09_D08_r2.wav,D08,other
+S09_D30_r1.wav,D30,other
+S06_D25_r2.wav,D25,d̪
+S09_D15_r3.wav,D15,p
+S09_D05_r3.wav,D05,v
+S02_D09_r1.wav,D09,other
+S01_D30_r2.wav,D30,kept
+S04_D26_r2.wav,D26,t
+S11_D32_r2.wav,D32,vowel added
+S04_D17_r3.wav,D17,other
+S03_D35_r3.wav,D35,vowel inside
+S03_D11_r2.wav,D11,dʒ
+S11_D10_r2.wav,D10,z
+S08_D09_r2.wav,D09,s
+S05_D26_r2.wav,D26,d̪
+S03_D07_r3.wav,D07,w
+S04_D27_r2.wav,D27,other
+S05_D35_r3.wav,D35,vowel inside
+S08_D26_r3.wav,D26,t̪
+S05_D28_r2.wav,D28,consonant dropped
+S07_D08_r3.wav,D08,other
+S11_D25_r1.wav,D25,θ
+S03_D14_r3.wav,D14,s
+S08_D29_r3.wav,D29,consonant dropped
+S06_D35_r3.wav,D35,vowel before
+S11_D11_r1.wav,D11,z
+S12_D04_r1.wav,D04,v
+S01_D36_r3.wav,D36,other
+S05_D14_r2.wav,D14,s
+S01_D27_r2.wav,D27,vowel added
+S11_D31_r2.wav,D31,other
+S12_D07_r2.wav,D07,other
+S02_D03_r2.wav,D03,ʋ
+S11_D07_r1.wav,D07,v
+S08_D11_r1.wav,D11,s
+S02_D25_r3.wav,D25,t̪
+S06_D18_r2.wav,D18,pʰ
+S01_D12_r1.wav,D12,dʒ
+S05_D07_r1.wav,D07,w
+S02_D17_r3.wav,D17,other
+S08_D28_r2.wav,D28,vowel added
+S08_D27_r1.wav,D27,other
+S05_D35_r2.wav,D35,vowel inside
+S01_D06_r3.wav,D06,b
+S08_D30_r2.wav,D30,other
+S11_D15_r3.wav,D15,pʰ
+S08_D33_r1.wav,D33,vowel before
+S07_D02_r1.wav,D02,other
+S05_D06_r1.wav,D06,v
+S05_D08_r1.wav,D08,other
+S02_D34_r2.wav,D34,other
+S07_D36_r3.wav,D36,vowel inside
+S06_D22_r2.wav,D22,ð
+S10_D23_r3.wav,D23,ð
+S05_D13_r3.wav,D13,z
+S04_D05_r1.wav,D05,other
+S07_D11_r2.wav,D11,dʒ
+S04_D31_r3.wav,D31,vowel added
+S11_D20_r1.wav,D20,pʰ
+S07_D25_r3.wav,D25,t̪
+S06_D35_r1.wav,D35,other
+S04_D33_r1.wav,D33,kept
+S06_D16_r3.wav,D16,pʰ
+S08_D21_r3.wav,D21,other
+S05_D24_r3.wav,D24,ð
+S12_D28_r1.wav,D28,other
+S07_D27_r3.wav,D27,kept
+S12_D14_r2.wav,D14,other
+S02_D22_r2.wav,D22,t
+S08_D19_r1.wav,D19,other
+S10_D09_r1.wav,D09,other
+S06_D28_r2.wav,D28,kept
+S04_D28_r3.wav,D28,other
+S03_D23_r3.wav,D23,t̪ʰ
+S03_D17_r2.wav,D17,f
+S03_D05_r2.wav,D05,b
+S07_D16_r1.wav,D16,p
+S11_D18_r1.wav,D18,f
+S08_D21_r2.wav,D21,d
+S08_D24_r3.wav,D24,ð
+S09_D03_r3.wav,D03,v
+S07_D13_r1.wav,D13,other
+S05_D28_r1.wav,D28,consonant dropped
+S09_D11_r1.wav,D11,z
+S11_D08_r1.wav,D08,other
+S01_D25_r2.wav,D25,θ
+S01_D10_r1.wav,D10,z
+S03_D32_r3.wav,D32,other
+S01_D34_r3.wav,D34,kept
+S02_D02_r3.wav,D02,ʋ
+S09_D35_r2.wav,D35,other
+S01_D14_r2.wav,D14,dʒ
+S04_D28_r2.wav,D28,vowel added
+S10_D32_r2.wav,D32,other
+S10_D06_r3.wav,D06,ʋ
+S03_D12_r2.wav,D12,other
+S11_D19_r3.wav,D19,other
+S06_D30_r2.wav,D30,other
+S02_D33_r2.wav,D33,other
+S09_D29_r3.wav,D29,kept
+S11_D34_r1.wav,D34,vowel before
+S09_D18_r1.wav,D18,p
+S03_D03_r3.wav,D03,v
+S01_D29_r2.wav,D29,vowel added
+S07_D23_r1.wav,D23,d̪
+S07_D01_r2.wav,D01,other
+S01_D04_r3.wav,D04,w
+S01_D21_r1.wav,D21,d
+S05_D15_r2.wav,D15,f
+S11_D10_r3.wav,D10,z
+S11_D28_r1.wav,D28,consonant dropped
+S09_D04_r3.wav,D04,b
+S04_D03_r3.wav,D03,other
+S02_D34_r3.wav,D34,other
+S11_D33_r1.wav,D33,other
+S06_D35_r2.wav,D35,vowel before
+S01_D08_r3.wav,D08,w
+S02_D28_r1.wav,D28,other
+S04_D02_r3.wav,D02,ʋ
+S08_D34_r1.wav,D34,vowel before
+S06_D10_r3.wav,D10,s
+S09_D17_r1.wav,D17,pʰ
+S01_D31_r1.wav,D31,kept
+S01_D15_r2.wav,D15,f
+S09_D27_r2.wav,D27,other
+S04_D05_r3.wav,D05,other
+S03_D19_r2.wav,D19,f
+S12_D12_r2.wav,D12,dʒ
+S01_D03_r2.wav,D03,w
+S04_D15_r2.wav,D15,f
+S12_D01_r3.wav,D01,v
+S10_D01_r2.wav,D01,other
+S11_D13_r1.wav,D13,z
+S05_D20_r2.wav,D20,other
+S05_D02_r2.wav,D02,other
+S12_D25_r3.wav,D25,θ
+S10_D16_r1.wav,D16,pʰ
+S07_D17_r2.wav,D17,f
+S11_D14_r3.wav,D14,other
+S07_D23_r2.wav,D23,other
+S05_D09_r3.wav,D09,dʒ
+S02_D35_r1.wav,D35,vowel before
+S12_D13_r1.wav,D13,z
+S07_D12_r2.wav,D12,dʒ
+S02_D01_r3.wav,D01,other
+S12_D36_r1.wav,D36,vowel inside
+S12_D36_r3.wav,D36,vowel before
+S11_D35_r2.wav,D35,vowel inside
+S05_D21_r2.wav,D21,t̪
+S05_D23_r1.wav,D23,d
+S07_D29_r3.wav,D29,consonant dropped
+S12_D05_r1.wav,D05,w
+S01_D04_r1.wav,D04,other
+S02_D01_r2.wav,D01,w
+S10_D02_r2.wav,D02,b
+S07_D06_r1.wav,D06,ʋ
+S06_D06_r1.wav,D06,ʋ
+S09_D34_r2.wav,D34,kept
+S09_D26_r2.wav,D26,t
+S09_D12_r3.wav,D12,other
+S11_D18_r3.wav,D18,other
+S01_D36_r1.wav,D36,kept
+S08_D17_r2.wav,D17,p
+S11_D05_r3.wav,D05,b
+S02_D30_r1.wav,D30,consonant dropped
+S10_D25_r2.wav,D25,d̪
+S11_D28_r2.wav,D28,other
+S06_D31_r2.wav,D31,vowel added
+S09_D10_r2.wav,D10,s
+S12_D33_r3.wav,D33,other
+S03_D20_r1.wav,D20,pʰ
+S07_D32_r2.wav,D32,other
+S03_D01_r2.wav,D01,w
+S05_D30_r3.wav,D30,vowel added
+S04_D20_r1.wav,D20,p
+S08_D14_r1.wav,D14,dʒ
+S10_D18_r1.wav,D18,other
+S11_D17_r2.wav,D17,f
+S04_D22_r2.wav,D22,d̪
+S10_D23_r2.wav,D23,d̪
+S04_D14_r3.wav,D14,dʒ
+S03_D24_r2.wav,D24,d̪
+S11_D06_r1.wav,D06,w
+S03_D35_r2.wav,D35,vowel inside
+S03_D18_r1.wav,D18,pʰ
+S06_D27_r3.wav,D27,consonant dropped
+S04_D16_r3.wav,D16,f
+S01_D34_r1.wav,D34,other
+S06_D21_r2.wav,D21,t̪
+S05_D20_r3.wav,D20,f
+S09_D09_r2.wav,D09,dʒ
+S06_D26_r3.wav,D26,θ
+S08_D04_r2.wav,D04,ʋ
+S04_D17_r2.wav,D17,other
+S09_D29_r1.wav,D29,kept
+S11_D15_r1.wav,D15,f
+S04_D36_r3.wav,D36,vowel before
+S06_D32_r2.wav,D32,vowel added
+S07_D07_r3.wav,D07,b
+S09_D18_r2.wav,D18,pʰ
+S08_D13_r2.wav,D13,s
+S02_D33_r3.wav,D33,vowel inside
+S07_D34_r1.wav,D34,kept
+S07_D12_r1.wav,D12,dʒ
+S12_D11_r1.wav,D11,dʒ
+S07_D04_r2.wav,D04,v
+S03_D07_r1.wav,D07,b
+S03_D24_r1.wav,D24,d
+S10_D17_r2.wav,D17,pʰ
+S06_D03_r1.wav,D03,b
+S09_D15_r1.wav,D15,pʰ
+S11_D28_r3.wav,D28,consonant dropped
+S07_D18_r2.wav,D18,p
+S02_D08_r3.wav,D08,b
+S12_D34_r2.wav,D34,other
+S08_D35_r1.wav,D35,vowel inside
+S09_D28_r2.wav,D28,other
+S10_D08_r3.wav,D08,other
+S04_D08_r3.wav,D08,w
+S05_D31_r3.wav,D31,consonant dropped
+S02_D06_r1.wav,D06,ʋ
+S10_D29_r2.wav,D29,vowel added
+S04_D27_r3.wav,D27,other
+S11_D30_r3.wav,D30,consonant dropped
+S05_D14_r3.wav,D14,dʒ
+S02_D25_r1.wav,D25,d̪
+S03_D02_r3.wav,D02,ʋ
+S01_D17_r3.wav,D17,p
+S12_D10_r1.wav,D10,other
+S05_D02_r3.wav,D02,other
+S12_D14_r3.wav,D14,dʒ
+S10_D30_r2.wav,D30,consonant dropped
+S12_D26_r2.wav,D26,d̪
+S09_D05_r1.wav,D05,ʋ
+S10_D09_r2.wav,D09,other
+S06_D31_r1.wav,D31,consonant dropped
+S11_D09_r2.wav,D09,z
+S10_D05_r1.wav,D05,other
+S06_D25_r1.wav,D25,d
+S09_D16_r1.wav,D16,pʰ
+S12_D36_r2.wav,D36,kept
+S03_D31_r2.wav,D31,other
+S10_D01_r1.wav,D01,w
+S04_D34_r2.wav,D34,other
+S01_D07_r3.wav,D07,ʋ
+S05_D09_r2.wav,D09,z
+S07_D03_r2.wav,D03,b
+S03_D26_r1.wav,D26,other
+S07_D16_r3.wav,D16,pʰ
+S10_D05_r3.wav,D05,ʋ
+S02_D15_r1.wav,D15,pʰ
+S06_D07_r2.wav,D07,ʋ
+S10_D03_r3.wav,D03,w
+S12_D15_r3.wav,D15,other
+S02_D26_r3.wav,D26,d̪
+S01_D30_r3.wav,D30,kept
+S05_D18_r2.wav,D18,other
+S04_D29_r1.wav,D29,other
+S05_D22_r2.wav,D22,d̪
+S03_D32_r2.wav,D32,other
+S11_D10_r1.wav,D10,z
+S03_D20_r2.wav,D20,p
+S11_D08_r2.wav,D08,other
+S05_D35_r1.wav,D35,kept
+S06_D34_r2.wav,D34,kept
+S07_D09_r1.wav,D09,dʒ
+S03_D08_r2.wav,D08,ʋ
+S08_D05_r3.wav,D05,w
+S12_D23_r1.wav,D23,θ
+S01_D11_r1.wav,D11,other
+S12_D06_r2.wav,D06,ʋ
+S09_D03_r1.wav,D03,b
+S12_D24_r3.wav,D24,ð
+S04_D30_r1.wav,D30,kept
+S08_D32_r2.wav,D32,kept
+S12_D29_r2.wav,D29,consonant dropped
+S11_D24_r2.wav,D24,d
+S03_D03_r1.wav,D03,other
+S01_D05_r1.wav,D05,other
+S05_D27_r1.wav,D27,vowel added
+S03_D34_r2.wav,D34,other
+S08_D15_r3.wav,D15,p
+S09_D19_r2.wav,D19,other
+S03_D17_r3.wav,D17,other
+S05_D06_r3.wav,D06,other
+S05_D36_r3.wav,D36,vowel before
+S11_D31_r1.wav,D31,consonant dropped
+S03_D05_r1.wav,D05,v
+S10_D22_r1.wav,D22,other
+S10_D20_r3.wav,D20,f
+S10_D25_r3.wav,D25,t̪ʰ
+S11_D13_r2.wav,D13,other
+S01_D17_r1.wav,D17,f
+S01_D19_r2.wav,D19,f
+S12_D28_r2.wav,D28,vowel added
+S12_D20_r1.wav,D20,p
+S10_D19_r1.wav,D19,p
+S09_D25_r3.wav,D25,t̪
+S02_D06_r2.wav,D06,b
+S05_D10_r2.wav,D10,dʒ
+S08_D14_r2.wav,D14,other
+S08_D10_r3.wav,D10,s
+S05_D04_r3.wav,D04,b
+S12_D09_r3.wav,D09,z
+S07_D20_r3.wav,D20,other
+S05_D08_r2.wav,D08,b
+S06_D25_r3.wav,D25,t̪
+S05_D16_r2.wav,D16,f
+S01_D35_r3.wav,D35,vowel inside
+S04_D21_r1.wav,D21,θ
+S04_D14_r2.wav,D14,z
+S11_D07_r3.wav,D07,v
+S12_D15_r1.wav,D15,p
+S01_D36_r2.wav,D36,kept
+S07_D21_r3.wav,D21,t
+S08_D20_r2.wav,D20,pʰ
+S07_D08_r2.wav,D08,other
+S08_D28_r1.wav,D28,vowel added
+S05_D34_r3.wav,D34,vowel before
+S08_D24_r2.wav,D24,t̪
+S11_D33_r3.wav,D33,other
+S04_D25_r2.wav,D25,other
+S08_D25_r1.wav,D25,d
+S04_D33_r3.wav,D33,other
+S02_D28_r2.wav,D28,vowel added
+S01_D23_r3.wav,D23,t
+S02_D24_r2.wav,D24,d̪
+S08_D12_r1.wav,D12,other
+S07_D17_r1.wav,D17,f
+S09_D24_r2.wav,D24,d
+S05_D33_r3.wav,D33,other
+S12_D34_r1.wav,D34,other
+S11_D04_r2.wav,D04,b
+S03_D09_r3.wav,D09,z
+S07_D15_r2.wav,D15,pʰ
+S01_D12_r2.wav,D12,dʒ
+S12_D17_r2.wav,D17,p
+S03_D13_r3.wav,D13,z
+S03_D01_r1.wav,D01,other
+S01_D02_r3.wav,D02,v
+S03_D29_r1.wav,D29,vowel added
+S01_D26_r3.wav,D26,t̪
+S12_D05_r3.wav,D05,ʋ
+S09_D15_r2.wav,D15,pʰ
+S09_D02_r3.wav,D02,b
+S11_D06_r2.wav,D06,v
+S03_D03_r2.wav,D03,ʋ
+S06_D30_r3.wav,D30,other
+S11_D32_r3.wav,D32,consonant dropped
+S03_D34_r1.wav,D34,other
+S02_D23_r3.wav,D23,d̪
+S03_D15_r3.wav,D15,f
+S07_D29_r2.wav,D29,consonant dropped
+S02_D22_r1.wav,D22,t̪
+S08_D32_r1.wav,D32,other
+S09_D35_r3.wav,D35,vowel before
+S01_D29_r1.wav,D29,consonant dropped
+S12_D31_r3.wav,D31,kept
+S07_D31_r3.wav,D31,vowel added
+S10_D14_r3.wav,D14,s
+S06_D23_r3.wav,D23,ð
+S03_D06_r2.wav,D06,w
+S11_D17_r3.wav,D17,p
+S02_D13_r1.wav,D13,z
+S04_D19_r3.wav,D19,pʰ
+S07_D36_r1.wav,D36,vowel inside
+S06_D04_r1.wav,D04,w
+S12_D08_r3.wav,D08,other
+S01_D35_r1.wav,D35,other
+S07_D03_r1.wav,D03,b
+S02_D19_r3.wav,D19,pʰ
+S03_D15_r1.wav,D15,other
+S04_D06_r3.wav,D06,b
+S09_D12_r2.wav,D12,dʒ
+S11_D02_r1.wav,D02,b
+S07_D10_r2.wav,D10,dʒ
+S07_D11_r1.wav,D11,dʒ
+S09_D25_r1.wav,D25,other
+S02_D29_r1.wav,D29,consonant dropped
+S12_D22_r3.wav,D22,t
+S12_D03_r3.wav,D03,w
+S02_D35_r2.wav,D35,vowel inside
+S10_D33_r2.wav,D33,other
+S02_D17_r2.wav,D17,f
+S06_D08_r3.wav,D08,ʋ
+S06_D23_r1.wav,D23,θ
+S04_D06_r1.wav,D06,b
+S12_D23_r2.wav,D23,t
+S04_D20_r2.wav,D20,pʰ
+S02_D06_r3.wav,D06,b
+S11_D36_r2.wav,D36,other
+S01_D34_r2.wav,D34,other
+S02_D08_r2.wav,D08,b
+S08_D06_r1.wav,D06,b
+S04_D17_r1.wav,D17,other
+S11_D33_r2.wav,D33,other
+S06_D06_r2.wav,D06,w
+S10_D22_r3.wav,D22,ð
+S12_D12_r3.wav,D12,z
+S08_D13_r1.wav,D13,dʒ
+S03_D16_r3.wav,D16,p
+S10_D15_r2.wav,D15,f
+S10_D26_r3.wav,D26,t̪ʰ
+S04_D02_r2.wav,D02,w
+S02_D30_r2.wav,D30,consonant dropped
+S03_D33_r3.wav,D33,vowel before
+S08_D05_r2.wav,D05,b
+S03_D14_r1.wav,D14,other
+S03_D02_r1.wav,D02,other
+S02_D04_r2.wav,D04,other
+S04_D13_r1.wav,D13,z
+S08_D17_r3.wav,D17,f
+S09_D09_r1.wav,D09,s
+S11_D14_r2.wav,D14,s
+S12_D31_r1.wav,D31,kept
+S08_D03_r1.wav,D03,b
+S11_D34_r2.wav,D34,vowel before
+S09_D08_r1.wav,D08,b
+S10_D27_r3.wav,D27,kept
+S01_D14_r1.wav,D14,dʒ
+S12_D20_r3.wav,D20,p
+S10_D17_r1.wav,D17,f
+S12_D13_r3.wav,D13,other
+S09_D22_r2.wav,D22,t̪ʰ
+S02_D30_r3.wav,D30,consonant dropped
+S08_D01_r2.wav,D01,v
+S09_D28_r3.wav,D28,other
+S03_D27_r1.wav,D27,kept
+S06_D16_r1.wav,D16,pʰ
+S01_D27_r1.wav,D27,vowel added

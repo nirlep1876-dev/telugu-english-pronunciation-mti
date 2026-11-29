@@ -1,0 +1,11 @@
+Listener agreement (clips heard by two listeners)
+
+f_p            n=216   agreement  30.1%   kappa 0.05
+final_cluster  n=216   agreement  23.1%   kappa 0.01
+s_cluster      n=144   agreement  23.6%   kappa 0.00
+th             n=216   agreement  10.2%   kappa -0.03
+v_w            n=288   agreement  19.4%   kappa 0.01
+z_dz           n=216   agreement  21.8%   kappa -0.03
+ALL            n=1296  agreement  21.1%   kappa 0.15
+
+Final labels: 1296   still to resolve: 0

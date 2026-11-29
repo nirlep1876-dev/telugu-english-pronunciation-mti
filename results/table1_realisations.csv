@@ -1,0 +1,57 @@
+contrast,target,label,percent,clips
+f_p,f,f,80.6,144
+f_p,f,other,9.7,144
+f_p,f,pʰ,8.3,144
+f_p,f,p,1.4,144
+f_p,pʰ,p,61.1,72
+f_p,pʰ,other,30.6,72
+f_p,pʰ,f,5.6,72
+f_p,pʰ,pʰ,2.8,72
+final_cluster,kept,kept,77.8,216
+final_cluster,kept,other,19.9,216
+final_cluster,kept,vowel added,1.4,216
+final_cluster,kept,consonant dropped,0.9,216
+s_cluster,kept,kept,88.9,144
+s_cluster,kept,other,7.6,144
+s_cluster,kept,vowel before,2.1,144
+s_cluster,kept,vowel inside,1.4,144
+th,d,d̪,63.9,36
+th,d,t̪,13.9,36
+th,d,t̪ʰ,13.9,36
+th,d,other,2.8,36
+th,d,ð,2.8,36
+th,d,θ,2.8,36
+th,t,t̪,77.8,36
+th,t,t̪ʰ,8.3,36
+th,t,θ,5.6,36
+th,t,d̪,2.8,36
+th,t,other,2.8,36
+th,t,t,2.8,36
+th,ð,ð,69.4,72
+th,ð,other,18.1,72
+th,ð,t̪ʰ,4.2,72
+th,ð,θ,4.2,72
+th,ð,d,1.4,72
+th,ð,d̪,1.4,72
+th,ð,t,1.4,72
+th,θ,θ,68.1,72
+th,θ,other,16.7,72
+th,θ,ð,8.3,72
+th,θ,t̪,5.6,72
+th,θ,d,1.4,72
+v_w,v,v,78.5,144
+v_w,v,other,14.6,144
+v_w,v,ʋ,2.8,144
+v_w,v,b,2.1,144
+v_w,v,w,2.1,144
+v_w,w,w,77.8,144
+v_w,w,other,17.4,144
+v_w,w,v,2.8,144
+v_w,w,ʋ,2.1,144
+z_dz,dʒ,dʒ,79.2,72
+z_dz,dʒ,other,16.7,72
+z_dz,dʒ,s,4.2,72
+z_dz,z,z,90.3,144
+z_dz,z,other,6.2,144
+z_dz,z,s,2.1,144
+z_dz,z,dʒ,1.4,144

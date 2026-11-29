@@ -1,0 +1,7 @@
+contrast,clips,classes,accuracy_%,balanced_accuracy_%,always_guess_most_common_%,evaluation
+f_p,216,f / other / p / pʰ,58.8,42.4,55.6,leave-one-speaker-out
+final_cluster,216,kept / other,69.0,64.4,77.8,leave-one-speaker-out
+s_cluster,144,kept / other,79.9,66.8,88.9,leave-one-speaker-out
+th,216,d̪ / other / t̪ / t̪ʰ / ð / θ,58.3,49.6,26.4,leave-one-speaker-out
+v_w,288,other / v / w / ʋ,56.9,39.2,40.6,leave-one-speaker-out
+z_dz,216,dʒ / other / s / z,74.1,48.2,60.2,leave-one-speaker-out
