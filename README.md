@@ -47,3 +47,33 @@ pip install -r requirements.txt
 streamlit run app.py
 #    -> Opens automatically in your browser at http://localhost:8501
 #    -> Allow microphone access to record live, or upload an audio clip to test immediately
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Research Pipeline & Usage
+If you are reproducing the full dataset analysis or retraining the models from scratch, run these commands from the project root folder:
+
+Bash
+# 1. Generate shuffled prompt sheets (36 words x 3 reps = 108 prompts per speaker)
+python 1_make_prompts.py S01 S02 ...
+
+# 2. Record on laptop OR split a continuous phone recording into 108 clips
+python 2_record.py S01
+python 2b_split_phone_recording.py data/audio/Speaker_S01.m4a
+
+# 3. Extract acoustic cues using parselmouth -> results/features.csv
+python 3_extract_features.py
+
+# 4. Blind labelling by two independent listeners (L1 then L2), then combine & resolve
+python 4_listen_and_label.py L1
+python 4_listen_and_label.py L2
+python 4b_combine_labels.py
+
+# 5. Generate substitution tables, age-of-learning comparisons, and charts -> results/
+python 5_analyze.py
+
+# 6. Train per-contrast classifiers with leave-one-speaker-out evaluation -> models/classifier.joblib
+python 6_train_classifier.py
+
+# 7. Launch the interactive feedback web app
+streamlit run app.py
